@@ -1,0 +1,26 @@
+{
+  "command": "node",
+  "args": ["main.mjs"],
+  "env": {
+    "SWARM_OVERVIEW": "true",
+    "SWARM_GRAPH_TAB": "true",
+    "SWARM_RAW_TAB": "true"
+  },
+  "restart_policy": "always",
+  "display_name": "BS Swarm",
+  "description": "Live BS Swarm menu (/bs): summon any model at any desired difficulty, see which model each working agent is currently using, and terminate workers with no limit.",
+  "has_web_ui": true,
+  "agent_permissions": {
+    "allows_user_interactions": true
+  },
+  "ui_config": {
+    "display_name": "BS Swarm",
+    "views": [
+      {
+        "path": "/",
+        "entrypoint": "SIDECAR_UI_ENTRYPOINT_AUX_PANE",
+        "title": "BS Swarm"
+      }
+    ]
+  }
+}

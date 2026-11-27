@@ -1,0 +1,6 @@
+{
+  "name": "bs_board",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "BS Swarm sidecar menu (/bs) with multi-model difficulty summoning, active working model badges, unlimited workers, and termination controls"
+}

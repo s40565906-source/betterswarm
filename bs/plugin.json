@@ -1,0 +1,12 @@
+{
+  "name": "bs",
+  "displayName": "BS Swarm",
+  "version": "1.1.0",
+  "description": "Better Swarm (/bs): Gemini-only by default, automatically reads live usage/quota left (or manual override) to tailor Gemini models and thinking effort across 4 modes (Low, Normal, High, Unlimited) with live working-model display, no worker limit, and instant termination.",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "/bs Check my live Gemini usage left and run a parallel swarm tailored to my remaining quota",
+    "/bs Run in unlimited thinking effort mode with Gemini 4 Neon (XHigh) and Gemini 4 Hydrogen (XHigh)",
+    "/bs I have 25% usage left — tailor the Gemini models and thinking effort to normal mode"
+  ]
+}
